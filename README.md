@@ -15,6 +15,14 @@ Chaque TP est publié sur sa **propre branche**. La branche `main` contient le T
 |---|---|
 | `main` | TP 0 — Introduction (Python, VS Code, Git) et TP 0 bis |
 | `tp1` | TP 1 — Découverte expérimentale de la complexité |
+| `tp2` | TP 2 — Complexité temporelle |
+| `tp3` | TP 3 — Arbres |
+| `tp4` | TP 4 — Graphes |
+| `tp5` | TP 5 — Graphes (suite) |
+| `tp6` | TP 6 — Visualisation |
+| `tp7` | TP 7 — Tas |
+
+Chaque branche contient aussi les corrigés (`_corrige` / `_solution`).
 
 Les notebooks existent en français (`_FR`) et en anglais (`_EN`).
 
@@ -93,6 +101,14 @@ Each lab is published on its **own branch**. The `main` branch holds Lab 0.
 |---|---|
 | `main` | Lab 0 — Introduction (Python, VS Code, Git) and Lab 0 bis |
 | `tp1` | Lab 1 — Experimental discovery of complexity |
+| `tp2` | Lab 2 — Time complexity |
+| `tp3` | Lab 3 — Trees |
+| `tp4` | Lab 4 — Graphs |
+| `tp5` | Lab 5 — Graphs (continued) |
+| `tp6` | Lab 6 — Visualisation (FR) |
+| `tp7` | Lab 7 — Heaps (FR) |
+
+Each branch also contains the solutions (`_corrige` / `_solution`).
 
 Notebooks exist in French (`_FR`) and English (`_EN`).
 
